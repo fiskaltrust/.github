@@ -5,7 +5,7 @@ labels: 'bug'
 ---
 
 <!--
-Please keep in mind that the GitHub issue tracker is not intended as a general support forum, but for reporting bugs and feature requests. Questions that arise during implementation should be asked in the discussion section: https://github.com/fiskaltrust/middleware-launcher/discussions
+Please keep in mind that the GitHub issue tracker is not intended as a general support forum, but for reporting bugs and feature requests.
 For problems with existing installations or rollouts, please reach out to our Customer Success teams via support@fiskaltrust.[at/de/fr].
 -->
 
